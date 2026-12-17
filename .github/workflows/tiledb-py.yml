@@ -2,10 +2,10 @@ name: tiledb-py
 on:
   # This job depends on a previous passing run of TileDB conda nightly.
   # Schedule for conda nightly against TileDB-Py should begin after TileDB core.
-  schedule:
-    # Every Monday at 3 AM UTC (Sunday at 10 PM EST; 11 PM EDT)
-    # https://crontab.guru/#0_3_*_*_1
-     - cron: "0 3 * * 1"
+  # schedule:
+  #   # Every Monday at 3 AM UTC (Sunday at 10 PM EST; 11 PM EDT)
+  #   # https://crontab.guru/#0_3_*_*_1
+  #    - cron: "0 3 * * 1"
   workflow_dispatch:
 defaults:
   run:

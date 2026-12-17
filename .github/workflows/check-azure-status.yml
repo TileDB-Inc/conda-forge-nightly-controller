@@ -3,10 +3,10 @@
 # https://learn.microsoft.com/en-us/rest/api/azure/devops/build/status/get
 name: check-azure-status
 on:
-  schedule:
-     # Every Monday at 11 AM UTC (6 AM EST; 7 AM EDT)
-     # https://crontab.guru/#0_11_*_*_1
-     - cron: "0 11 * * 1"
+  # schedule:
+  #    # Every Monday at 11 AM UTC (6 AM EST; 7 AM EDT)
+  #    # https://crontab.guru/#0_11_*_*_1
+  #    - cron: "0 11 * * 1"
   workflow_dispatch:
 jobs:
   tiledb-feedstock:

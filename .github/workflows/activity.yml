@@ -4,10 +4,10 @@
 # https://docs.github.com/en/actions/managing-workflow-runs/disabling-and-enabling-a-workflow
 name: activity
 on:
-  schedule:
-     # "At 00:00 on day-of-month 1."
-     # https://crontab.guru/#0_0_1_*_*
-     - cron: "0 0 1 * *"
+  # schedule:
+  #    # "At 00:00 on day-of-month 1."
+  #    # https://crontab.guru/#0_0_1_*_*
+  #    - cron: "0 0 1 * *"
   workflow_dispatch:
 jobs:
   commit:
